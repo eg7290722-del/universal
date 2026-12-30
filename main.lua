@@ -1,4 +1,4 @@
--- TAKIS TELEPORT — UI demo only
+-- TAKIS TELEPORT — UI  
 -- For a Roblox Studio project you own.
 -- This demo checks a local key and displays ACTIVE status.
 -- It does NOT teleport players or bypass anti-cheat systems.
@@ -8,7 +8,7 @@ local player = Players.LocalPlayer
 local KEY = "TAKIS_0692"
 
 local gui = Instance.new("ScreenGui")
-gui.Name = "TakisTeleportDemo"
+gui.Name = "transport"
 gui.ResetOnSpawn = false
 gui.Parent = player:WaitForChild("PlayerGui")
 
@@ -36,7 +36,7 @@ local function label(text, size, position, color)
     item.Font = Enum.Font.Gotham
     item.Text = text
     item.TextColor3 = color or Color3.fromRGB(235, 241, 250)
-    item.TextSize = 13
+    item.TextSize = 12
     item.Parent = frame
     return item
 end
